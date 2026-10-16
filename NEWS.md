@@ -1,4 +1,4 @@
-# bacipair (development version)
+# bacipair 0.1.0
 
 ## Documentation and CI
 
