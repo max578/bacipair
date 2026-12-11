@@ -2,7 +2,7 @@ Package: bacipair
 Type: Package
 Title: BACI / Paired-DiD / Synthetic-Control Estimators for
     Carbon-MRV Audits
-Version: 0.1.0
+Version: 0.1.0.9000
 Authors@R: c(
     person(given = "Max",
            family = "Moldovan",

@@ -1,3 +1,8 @@
+# bacipair (development version)
+
+* Attaching the package prints a message: this is a development release, all
+  exports are experimental, and it is not on CRAN.
+
 # bacipair 0.1.0
 
 ## Documentation and CI

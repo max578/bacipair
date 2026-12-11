@@ -103,7 +103,7 @@ The simulator carries an explicit oracle: the panel-average ATT is
 exactly `mean(ite)` over treated post-treatment observations. Every
 distribution and seed is recorded.
 
-```{r simulate}
+```{r simulate, message = FALSE}
 library(bacipair)
 
 sim <- simulate_staggered_panel(
